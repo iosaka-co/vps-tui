@@ -5,7 +5,7 @@ vps-tui holds SSH access to your servers, so security reports get priority.
 ## Reporting a vulnerability
 
 Please **do not open a public issue**. Use GitHub's private reporting instead:
-[report a vulnerability](https://github.com/caiobarbosa-ads/vps-tui/security/advisories/new)
+[report a vulnerability](https://github.com/iosaka-co/vps-tui/security/advisories/new)
 (**Security → Report a vulnerability** on this repository).
 
 Include what you found, how to reproduce it and the version (`vps-tui --version`).

@@ -1,6 +1,6 @@
 # vps-tui
 
-[![CI](https://github.com/caiobarbosa-ads/vps-tui/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/caiobarbosa-ads/vps-tui/actions/workflows/ci.yml)
+[![CI](https://github.com/iosaka-co/vps-tui/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/iosaka-co/vps-tui/actions/workflows/ci.yml)
 [![crates.io](https://img.shields.io/crates/v/vps-tui.svg)](https://crates.io/crates/vps-tui)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
@@ -27,7 +27,7 @@ Try it without any server: `vps-tui --demo`.
 
 ## Install
 
-**Prebuilt binary** (Linux, macOS, Windows): download it from the [latest release](https://github.com/caiobarbosa-ads/vps-tui/releases/latest), extract it and put `vps-tui` somewhere in your `PATH`.
+**Prebuilt binary** (Linux, macOS, Windows): download it from the [latest release](https://github.com/iosaka-co/vps-tui/releases/latest), extract it and put `vps-tui` somewhere in your `PATH`.
 
 **With Cargo** (needs [Rust](https://rustup.rs)):
 
