@@ -5,7 +5,7 @@ TUI em Rust para monitorar VPS Linux, containers Docker e logs via SSH, sem agen
 ## Regras do projeto
 
 - **Segredos nunca no Git.** `hosts.toml`, chaves (`*.pem`, `*.key`, `id_ed25519*`, `id_rsa*`), `.env` e `acessos.md` estão no `.gitignore`. Só `hosts.example.toml`, com IPs de documentação (`203.0.113.x`, RFC 5737), é versionado. Confira `git status` antes de cada commit.
-- **Credenciais do projeto** (token do GitHub e outras) ficam no `acessos.md` da raiz, uma seção por conta. Nunca mostrar os valores no chat nem copiá-los para arquivos versionados.
+- **Credenciais do projeto** (token do GitHub e outras) ficam no Infisical. O `acessos.md` da raiz não guarda token nem chave. Nunca mostrar os valores no chat nem copiá-los para arquivos versionados.
 - **Raiz limpa:** só `Cargo.toml`, `Cargo.lock`, `README.md`, `LICENSE`, `CLAUDE.md`, `.gitignore`, `.github/` e `hosts.example.toml` (mais o `acessos.md`, ignorado). Código em `src/`; READMEs traduzidos e imagens em `docs/`; `SECURITY.md`, `CONTRIBUTING.md` e modelos em `.github/`.
 - **A UI nunca faz I/O.** Rede e SSH só nas tasks de `src/ssh/`; a UI recebe `AppEvent` por `mpsc` e manda `HostCommand` de volta. `state.rs` não tem I/O.
 - **Um host com problema não afeta os outros:** erro na sessão vira `HostStatus::Reconnecting` com backoff (2 s até 60 s); erro permanente (chave recusada, known_hosts) vira `HostStatus::Failed` e só tenta de novo com `r`, para não acionar o fail2ban. Pânico numa task de host é capturado (`catch_unwind`) e vira `Failed`.
