@@ -41,7 +41,8 @@ pub struct Metrics {
 
 impl Metrics {
     pub fn mem_pct(&self) -> Option<f64> {
-        (self.mem_total_kb > 0).then(|| self.mem_used_kb as f64 * 100.0 / self.mem_total_kb as f64)
+        (self.mem_total_kb > 0)
+            .then_some(self.mem_used_kb as f64 * 100.0 / self.mem_total_kb as f64)
     }
 }
 
