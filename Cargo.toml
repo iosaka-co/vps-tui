@@ -22,7 +22,7 @@ ratatui = "0.30"
 rpassword = "7.5.5"
 # russh-keys was merged into russh (module russh::keys) from 0.50 on
 # ring instead of the default aws-lc: aws-lc needs NASM to build on Windows
-russh = { version = "0.66", default-features = false, features = [
+russh = { version = "0.67", default-features = false, features = [
     "ring",
     "flate2",
     "cipher-aes-ctr",
