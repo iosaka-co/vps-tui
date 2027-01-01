@@ -19,7 +19,7 @@ crossterm = { version = "0.29", features = ["event-stream"] }
 dirs = "7"
 futures = "0.3"
 ratatui = "0.30"
-rpassword = "7.5.5"
+rpassword = "8.0.0"
 # russh-keys was merged into russh (module russh::keys) from 0.50 on
 # ring instead of the default aws-lc: aws-lc needs NASM to build on Windows
 russh = { version = "0.66", default-features = false, features = [
